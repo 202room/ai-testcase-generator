@@ -1,0 +1,40 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+
+# ── 敏感数据 ──
+output/
+product-requirement/requirements/
+product-requirement/archive/
+rules/project/project-knowledge-base/domestic/
+temp_*.*
+
+# ── Node ──
+node_modules/
+frontend/dist/
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── OS ──
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# ── 环境变量 ──
+.env
+.env.local
+.env.*.local
+
+# ── 临时文件 ──
+*.log
+*.tmp

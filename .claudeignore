@@ -1,0 +1,15 @@
+# 排除不需要进入上下文的文件，减少 token 消耗
+
+# 临时中间数据
+temp_xmind_ai.json
+
+# 输出的二进制文件
+output/**/*.xmind
+output/**/*.xlsx
+
+# Python 缓存
+*.pyc
+__pycache__/
+
+# 归档的修正日志（已提取规则，原始日志不再需要加载）
+rules/global/5-feedback-evolution/correction-log-archive.md
